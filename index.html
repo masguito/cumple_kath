@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Feliz Cumple, Kath 🎉</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎂</text></svg>">
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+  <main class="container">
+    <header class="hero">
+      <h1>¡Feliz Cumple, Kath! 🎂</h1>
+      <p>Dos mundos que te encantan, dos sorpresas con contraseña 💬🏁🧠</p>
+    </header>
+
+    <section class="cards">
+      <!-- Tarjeta: Formula 1 -->
+      <article class="card" data-section="f1" data-pass="boxbox">
+        <div class="card-icon">🏁</div>
+        <h2>Formula 1</h2>
+        <p>Ingresa la contraseña para ver tu mensaje.</p>
+        <button class="btn open" data-target="f1">Entrar</button>
+      </article>
+
+      <!-- Tarjeta: Psicología -->
+      <article class="card" data-section="psy" data-pass="psique">
+        <div class="card-icon">🧠</div>
+        <h2>Psicología</h2>
+        <p>Ingresa la contraseña para ver tu mensaje.</p>
+        <button class="btn open" data-target="psy">Entrar</button>
+      </article>
+    </section>
+
+    <!-- Modales de contraseña -->
+    <div class="modal" id="modal-f1" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close" data-close>&times;</button>
+        <h3>🔒 Formula 1</h3>
+        <p>Escribe la contraseña (pista: radio de pits 😉).</p>
+        <form class="pass-form" data-check="f1">
+          <input type="password" placeholder="Contraseña" autocomplete="off" required/>
+          <button class="btn">Desbloquear</button>
+          <small class="hint">Puedes cambiar esta clave en el HTML (data-pass).</small>
+        </form>
+        <p class="error" role="alert"></p>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-psy" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close" data-close>&times;</button>
+        <h3>🔒 Psicología</h3>
+        <p>Escribe la contraseña (pista: alma/mente en griego 😉).</p>
+        <form class="pass-form" data-check="psy">
+          <input type="password" placeholder="Contraseña" autocomplete="off" required/>
+          <button class="btn">Desbloquear</button>
+          <small class="hint">Puedes cambiar esta clave en el HTML (data-pass).</small>
+        </form>
+        <p class="error" role="alert"></p>
+      </div>
+    </div>
+
+    <!-- Mensajes ocultos -->
+    <section class="secret" id="secret-f1" hidden>
+      <h2>🏁 Para la campeona de nuestro paddock</h2>
+      <p class="type">
+        Hoy, con bandera verde y DRS activado, celebramos tu vuelta más especial. Kath,
+        eres <strong>pole position</strong> en carisma, <strong>volante suave</strong> en cada reto,
+        y <strong>estratega</strong> que sabe cuándo empujar y cuándo esperar el Safety Car.
+        Que este nuevo año te traiga podios, victorias y muchas vueltas rápidas. ¡Box, box… para abrazos
+        y pastel! 🏆✨
+      </p>
+      <p class="type">
+        Gracias por ser luz en cada curva, por tu risa que sobrepasa la recta principal,
+        y por recordarnos que con tu energía la bandera a cuadros siempre llega con sonrisa.
+        ¡Feliz cumpleaños, Kath! 🚀
+      </p>
+    </section>
+
+    <section class="secret" id="secret-psy" hidden>
+      <h2>🧠 Para la psicóloga con corazón gigante</h2>
+      <p class="type">
+        Kath, tu mirada empática y tu escucha auténtica son abrigo para quien te rodea.
+        Tienes la <strong>resiliencia</strong> para sostener, la <strong>curiosidad</strong> para comprender
+        y la <strong>pasión</strong> para transformar. En tu consulta y en tu vida, haces
+        que la mente y el corazón conversen bonito.
+      </p>
+      <p class="type">
+        Que este cumpleaños te encuentre orgullosa del camino, segura de tus dones y feliz
+        por todo lo que estás construyendo. Hoy celebramos a la profesional y a la amiga:
+        ¡brillas, Kath! 🎉💜
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>Hecho con 💛 para Kath. — <span class="tiny">Claves por defecto: “boxbox” y “psique”.</span></p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
